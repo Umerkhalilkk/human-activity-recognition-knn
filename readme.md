@@ -2,11 +2,9 @@
 
 A machine learning pipeline that classifies human physical activities — walking, sitting, standing, laying, walking upstairs, walking downstairs — from smartphone accelerometer and gyroscope data, using a K-Nearest Neighbors (KNN) classifier.
 
-Built for the Robotic System and Programming coursework, BS Robotics and Intelligent Systems, Bahria University Karachi Campus, under Engr. Shahrukh Ahmed Sheikh.
-
 ## Author
 
-Muhammad Umer — 02-239232-023
+Muhammad Umer
 
 ## Overview
 
@@ -83,3 +81,7 @@ The KNN-based classifier performed effectively on this dataset, achieving strong
 ## References
 
 - [Human Activity Recognition dataset — Kaggle](https://www.kaggle.com/datasets/erenaktas/human-activity-recognition)
+
+## License
+
+This project is released under the MIT License. See [`LICENSE`](LICENSE) for details.
